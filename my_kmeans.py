@@ -1,6 +1,7 @@
 import numpy as np
 from sklearn import datasets
 import matplotlib.pyplot as plt
+from sklearn.cluster import KMeans
 
 class MyKMeans:
     def __init__(self, K=5, max_iters=100):
@@ -68,7 +69,7 @@ class MyKMeans:
                 labels[sample_idx] = cluster_idx
         return labels
 
-from sklearn.cluster import KMeans
+
 
 # --- 生成聚类数据 ---
 # 生成3个簇的数据
